@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-26T16:08:21.159289+00:00",
+  "generatedAt": "2026-12-26T20:17:05.388015+00:00",
   "matches": [],
   "sourceStatus": [
     {
       "source": "NESINE",
       "url": "https://www.nesine.com/iddaa/futbol",
       "ok": false,
-      "pageLoaded": false,
-      "httpStatus": null,
+      "pageLoaded": true,
+      "httpStatus": 200,
       "matches": 0,
-      "error": "Page.goto: net::ERR_TIMED_OUT at https://www.nesine.com/iddaa/futbol\nCall log:\n  - navigating to \"https://www.nesine.com/iddaa/futbol\", waiting until \"domcontentloaded\"\n"
+      "error": "Sayfa açıldı ancak doğrulanabilir maç bulunamadı."
     },
     {
       "source": "MACKOLIK",
