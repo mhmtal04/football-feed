@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-26T09:37:09.701344+00:00",
+  "generatedAt": "2026-12-26T16:08:21.159289+00:00",
   "collector": "Playwright public-page fixture collector",
   "sources": [
     {
       "source": "NESINE",
       "url": "https://www.nesine.com/iddaa/futbol",
       "ok": false,
-      "pageLoaded": true,
-      "httpStatus": 200,
+      "pageLoaded": false,
+      "httpStatus": null,
       "matches": 0,
-      "error": "Sayfa açıldı ancak doğrulanabilir maç bulunamadı."
+      "error": "Page.goto: net::ERR_TIMED_OUT at https://www.nesine.com/iddaa/futbol\nCall log:\n  - navigating to \"https://www.nesine.com/iddaa/futbol\", waiting until \"domcontentloaded\"\n"
     },
     {
       "source": "MACKOLIK",
